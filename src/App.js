@@ -1,24 +1,35 @@
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route } from "react-router-dom";
+
+import Login from "./pages/Login";
+import Dashboard from "./pages/Dashboard";
+import CoursePage from "./pages/CoursePage";
+import Courses from "./pages/Courses";
+import Certificates from "./pages/Certificates";
+import Profile from "./pages/Profile";
+import Settings from "./pages/Settings";
+import Signup from "./pages/Signup";
+import Notes from "./pages/Notes";
+import ScrollToTop from "./components/ScrollToTop";
+import CertificatePage from "./pages/CertificatePage";
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <ScrollToTop />
+    <Routes>
+      <Route path="/" element={<Login />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<Signup />} />
+      <Route path="/dashboard" element={<Dashboard />} />
+      <Route path="/course/:id" element={<CoursePage />} />
+      <Route path="/courses" element={<Courses />} />
+      <Route path="/certificates" element={<Certificates />} />
+      <Route path="/certificate/:title" element={<CertificatePage />} />
+      <Route path="/profile" element={<Profile />} />
+      <Route path="/settings" element={<Settings />} />
+      <Route path="/notes/:id" element={<Notes />} />
+    </Routes>
+    </>
   );
 }
 
