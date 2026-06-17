@@ -50,7 +50,12 @@ function Login() {
       alert(
         "Login successful"
       );
+
+      if (userCredential.user.email ==="ashishbisht91056@gmail.com") {
+        navigate("/admin");
+      } else {
       navigate("/dashboard");
+      }
     } else {
       alert("Please verify your email first");
     }

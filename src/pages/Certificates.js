@@ -56,7 +56,7 @@ const Certificates = () => {
         style={{
           marginTop: "60px",
           textAlign: "center",
-          padding: "50px",
+          padding: "40px",
           borderRadius: "20px",
           background: darkMode ? "#1e293b" : "white",
         }}

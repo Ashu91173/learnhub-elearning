@@ -11,30 +11,35 @@ const CertificatePage = () => {
     <div
   style={{
     background: "#fdfbf5",
-    minHeight: "100vh",
-    padding: "40px",
+    minHeight: "95vh",
+    padding: "10px",
     display: "flex",
     justifyContent: "center",
     alignItems: "center",
     fontFamily: "'Times New Roman', serif",
+    overflow: "hidden",
+    boxSizing: "border-box",
   }}
 >
   <div
     style={{
-      width: "1100px",
+      width: "70%",
+      maxWidth: "100%",
+      minHeight: "90vh",
       background: "#fffdf8",
       border: "12px solid #c9a227",
       borderRadius: "12px",
-      padding: "60px",
+      padding: "10px",
       position: "relative",
       boxShadow: "0 0 40px rgba(0,0,0,0.2)",
       textAlign: "center",
+      boxSizing: "border-box",
     }}
   >
     {/* Top Title */}
     <h1
       style={{
-        fontSize: "80px",
+        fontSize: "50px",
         color: "#0b2c5f",
         marginBottom: "0px",
         letterSpacing: "4px",
@@ -58,7 +63,7 @@ const CertificatePage = () => {
     {/* Text */}
     <p
       style={{
-        marginTop: "50px",
+        marginTop: "40px",
         fontSize: "32px",
         color: "#444",
       }}
@@ -69,7 +74,7 @@ const CertificatePage = () => {
     {/* Student Name */}
     <h1
       style={{
-        fontSize: "90px",
+        fontSize: "36px",
         color: "#b8860b",
         margin: "30px 0",
         fontFamily: "cursive",
@@ -93,7 +98,7 @@ const CertificatePage = () => {
     {/* Course Name */}
     <h2
       style={{
-        fontSize: "65px",
+        fontSize: "40px",
         color: "#0f9d58",
         marginTop: "30px",
         fontWeight: "bold",

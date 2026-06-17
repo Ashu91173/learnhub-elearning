@@ -11,6 +11,7 @@ import Signup from "./pages/Signup";
 import Notes from "./pages/Notes";
 import ScrollToTop from "./components/ScrollToTop";
 import CertificatePage from "./pages/CertificatePage";
+import AdminDashboard from "./pages/AdminDashboard";
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
       <Route path="/profile" element={<Profile />} />
       <Route path="/settings" element={<Settings />} />
       <Route path="/notes/:id" element={<Notes />} />
+      <Route path="/admin" element={<AdminDashboard />} />
     </Routes>
     </>
   );
