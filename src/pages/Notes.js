@@ -10,7 +10,7 @@ import { db } from "../firebase";
 
 const Notes = () => {
     const { id } = useParams();
-    const decodeId = decodeURIComponent(id);
+    //const decodeId = decodeURIComponent(id);
     const [notes, setNotes] = useState([]);
     const filteredNotes = notes.filter((note) => note.title === id);
     const darkMode = localStorage.getItem("darkMode") === "true";
