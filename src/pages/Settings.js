@@ -11,11 +11,11 @@ const userEmail = user?.email || "No Email";
 
   const [darkMode, setDarkMode] = useState(localStorage.getItem("darkMode") === "true");
 
-  const toggleDarkMode = () => {
-    localStorage.setItem("darkMode", ! darkMode);
-    setDarkMode(!darkMode);
-    window.location.reload();
-  }
+  //const toggleDarkMode = () => {
+    //localStorage.setItem("darkMode", ! darkMode);
+    //setDarkMode(!darkMode);
+    //window.location.reload();
+  
 
   const handleLogout = () => {
     const confirmLogout = window.confirm("Are you sure you want to logout?");

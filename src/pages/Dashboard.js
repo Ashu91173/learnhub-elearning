@@ -294,18 +294,6 @@ const learningHours = completedCourses * 12;
   </div>
 );
 
-  {activePage === "certificates" && (
-    <Certificates Page/>
-  )}
-
-  {activePage === "profile" && (
-    <h1>Profile Page</h1>
-  )}
-
-  {activePage === "settings" && (
-    <h1>Settings Page</h1>
-  )}
-
 };
 
 
