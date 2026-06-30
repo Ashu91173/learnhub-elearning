@@ -1,5 +1,5 @@
 import React from "react";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import { auth } from "../firebase";
 
@@ -561,18 +561,15 @@ const CoursePage = () => {
 
   const course = courses[id];
 
-  const [completed, setCompleted] = useState(false);
+  const [completed] = useState(false);
 
 const [completedLessons, setCompletedLessons] = useState([0]);
-const [currentLesson, setCurrentLesson] = useState(0);
 
 const progress =
   completedLessons >= 1 ? 100 : 0;
 
   const quizUnlocked = completedLessons >= 1;
   const [showQuiz, setShowQuiz] = useState(false);
-
-const [quizPassed, setQuizPassed] = useState(false);
 
   return (
   <div

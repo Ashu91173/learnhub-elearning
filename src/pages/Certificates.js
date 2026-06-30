@@ -29,7 +29,6 @@ const Certificates = () => {
   },
 ];
 
-  const studentName = localStorage.getItem("studentName");
   const darkMode = localStorage.getItem("darkMode") === "true";
 
  return (
