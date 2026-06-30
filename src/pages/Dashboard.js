@@ -1,15 +1,12 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import React from "react";
 import { useNavigate } from "react-router-dom";
 import "../styles/dashboard.css";
-import courses from "./Courses";
 import Sidebar from "../components/Sidebar";
-import Certificates from "./Certificates";
 import { auth } from "../firebase";
 
 function Dashboard() {
-    const [activePage, setActivePage] = useState("dashboard");
-    const studentName = localStorage.getItem("studentName") || "student";
+  
     const darkMode = localStorage.getItem("darkMode") === "true";
     const navigate = useNavigate();
     const [search, setSearch] = useState("");
